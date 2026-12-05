@@ -1,0 +1,9 @@
+{
+  "name": "PeakCompanion",
+  "version_number": "0.12.3",
+  "website_url": "https://github.com/Unnori/PeakCompanion",
+  "description": "3D floating co-op companion Fish mod for PEAK (EN/ZH). Standalone-ready with 5-expression recolorable Fish, 1-slot bag, ledge helping hand, rescues & custom GLB/PNG/Live2D — plus optional Coopanion AI bridge.",
+  "dependencies": [
+    "BepInEx-BepInExPack_PEAK-5.4.75301"
+  ]
+}

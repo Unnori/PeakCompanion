@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <!-- Copy this file to LocalPaths.props and point to your local PEAK & BepInEx 5 folders -->
+    <PeakGameDir>C:\Program Files (x86)\Steam\steamapps\common\PEAK</PeakGameDir>
+    <PeakManagedDir>$(PeakGameDir)\PEAK_Data\Managed</PeakManagedDir>
+    <BepInExCoreDir>$(PeakGameDir)\BepInEx\core</BepInExCoreDir>
+
+    <!-- 可选：填写 r2modman 导入后的 Mod 目录，设置后每次 dotnet build 会自动更新该目录里的 PeakCompanion.dll -->
+    <!-- 例如：E:\Mods\PEAK\profiles\companiontest\BepInEx\plugins\Cortico-PeakCompanion -->
+    <DeployPluginDir></DeployPluginDir>
+  </PropertyGroup>
+</Project>
